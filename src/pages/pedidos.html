@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Minhas Compras - Loja</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header
+      id="header"
+      class="navbar navbar-expand-lg navbar-light bg-light shadow-sm"
+    >
+      <div class="container">
+        <a id="brand" class="navbar-brand" href="index.html"><strong>Minha Loja</strong></a>
+
+        <div class="d-flex ms-auto">
+          <a class="btn btn-outline-secondary me-3" href="index.html"
+            >Catálogo</a
+          >
+          <a id="cart-link" class="btn btn-primary" href="cart.html"
+            >Carrinho
+            <span id="cart-count" class="badge text-bg-secondary ms-1"
+              >0</span
+            ></a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <h1 class="mb-4 display-5 text-center"><strong>Consultar Meus Pedidos</strong></h1>
+
+      <!-- Seção de Busca por Cliente -->
+      <section id="order-search" class="card p-4 shadow-lg mb-5">
+        <h2 class="card-title h4 mb-3">Busca por E-mail</h2>
+        <form id="search-orders-form">
+          <div class="mb-3">
+            <label for="client-email" class="form-label"
+              >E-mail Cadastrado na Compra:</label
+            >
+            <input
+              type="email"
+              class="form-control"
+              id="client-email"
+              placeholder="Digite seu e-mail"
+              required
+            /> 
+          </div>
+          <button
+            type="submit"
+            class="btn btn-success w-100"
+            id="search-orders-btn">
+            Buscar Meus Pedidos
+          </button>
+        </form>
+      </section>
+
+      <!-- Mensagens de Status -->
+      <div id="status-message" class="alert d-none" role="alert">
+        <!-- Mensagens de sucesso ou erro serão injetadas aqui -->
+      </div>
+
+      <!-- Seção de Resultados dos Pedidos -->
+      <section id="orders-results" class="mt-5">
+        <h2 id="orders-title" class="mb-4 h3 d-none">Pedidos Encontrados:</h2>
+
+        <!-- Conteúdo onde os pedidos serão renderizados -->
+        <div id="orders-list" class="accordion" role="region">
+          <!-- Os cards/acordeões dos pedidos serão inseridos aqui pelo JavaScript -->
+        </div>
+
+        <div id="no-orders-found" class="text-center text-muted my-5 d-none">
+          Nenhum pedido encontrado para o e-mail informado.
+        </div>
+      </section>
+    </main>
+
+    <!-- Rodapé (Footer) -->
+    <footer id="footer" class="text-center py-3 bg-light mt-5 border-top">
+      © Minha Loja - Todos os direitos reservados.
+    </footer>
+
+    <!-- Scripts do Front-end -->
+    <script type="module" src="hooks/script.js"></script>
+    <script type="module" src="hooks/api.js"></script>
+    <script type="module" src="hooks/cart.js"></script>
+    <script type="module" src="hooks/pedidos.js"></script>
+  </body>
+</html>

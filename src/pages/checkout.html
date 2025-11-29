@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Finalizar Compra</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container py-5">
+        <h2>Finalizar Pedido</h2>
+        <div class="row">
+            <div class="col-md-4 order-md-last mb-4">
+                <h4 class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="text-primary">Seu carrinho</span>
+                    <span class="badge bg-primary rounded-pill" id="checkout-count">0</span>
+                </h4>
+                <ul class="list-group mb-3" id="checkout-summary">
+                    </ul>
+                <li class="list-group-item d-flex justify-content-between">
+                    <span>Total (BRL)</span>
+                    <strong id="checkout-total">R$ 0.00</strong>
+                </li>
+            </div>
+            <div class="col-md-8">
+                <h4 class="mb-3">Endereço de cobrança</h4>
+                <form id="checkout-form">
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <label for="nome" class="form-label">Nome Completo</label>
+                            <input type="text" class="form-control" id="nome" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="voce@exemplo.com" required>
+                        </div>
+                    </div>
+                    <hr class="my-4">
+                    <button class="w-100 btn btn-primary btn-lg" type="submit">Confirmar Compra</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="hooks/checkout.js"></script>
+</body>
+</html>
